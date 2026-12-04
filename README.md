@@ -5,7 +5,7 @@ won't give you a register map — industrial controllers, air dryers,
 compressors, VFDs, panel meters, and other bus-dwelling mystery boxes.
 
 Born out of automating a shop air-compressor system
-([Shop_Assistant](https://github.com/rydanmechfi/Shop_Assistant)) where one
+([Shop_Assistant](https://github.com/MechFi-Designs/Shop_Assistant)) where one
 vendor documented their Modbus interface beautifully and the other wouldn't
 hand over the protocol document at all.
 

@@ -65,7 +65,7 @@ is switched to °C, expect the registers to follow.
   is what made this look like a device-side permission problem for so long.
   **Any switch on this register needs `bitmask: 0x0001` explicitly set** —
   see the fix in
-  [Shop_Assistant/shop-controller.yaml](https://github.com/rydanmechfi/Shop_Assistant/blob/main/shop-controller.yaml).
+  [Shop_Assistant/shop-controller.yaml](https://github.com/MechFi-Designs/Shop_Assistant/blob/main/shop-controller.yaml).
 - Ruled out along the way, kept here so it isn't re-investigated: **F58
   "Remote switch type" and the S1 terminal do not gate reg-16 writes** —
   tested with S1 both unwired and physically jumpered closed, under both
@@ -76,4 +76,4 @@ is switched to °C, expect the registers to follow.
   A32 condensation) surface in the reg 7 bitfield.
 - ESPHome integration example (modbus_controller with
   `command_throttle: 600ms`): see
-  [Shop_Assistant/shop-controller.yaml](https://github.com/rydanmechfi/Shop_Assistant/blob/main/shop-controller.yaml).
+  [Shop_Assistant/shop-controller.yaml](https://github.com/MechFi-Designs/Shop_Assistant/blob/main/shop-controller.yaml).

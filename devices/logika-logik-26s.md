@@ -131,7 +131,7 @@ jumps 0 → ~(working hours) during a live maintenance reset.
 ## Scan procedure
 
 See the full write-up in
-[Shop_Assistant/docs/COMPRESSOR_MODBUS_SCAN.md](https://github.com/rydanmechfi/Shop_Assistant/blob/main/docs/COMPRESSOR_MODBUS_SCAN.md).
+[Shop_Assistant/docs/COMPRESSOR_MODBUS_SCAN.md](https://github.com/MechFi-Designs/Shop_Assistant/blob/main/docs/COMPRESSOR_MODBUS_SCAN.md).
 On macOS the adapter enumerates as `/dev/cu.usbserial-XXXX` (use `cu.*`, not
 `tty.*`). What worked here:
 
